@@ -1,0 +1,12 @@
+$ python portfolio/redfish_acceptance.py
+[
+  {
+    "field": "#Manager.Reset",
+    "failure": "no_reset_action"
+  },
+  {
+    "uri": "/redfish/v1/Managers/bmc",
+    "failure": "request_failed",
+    "status": 504
+  }
+]
