@@ -2,22 +2,22 @@
 
 面向服务器管理固件升级验收，读取升级前后的 Redfish 管理接口快照，核对设备身份、健康状态和重启能力。测试人员可按报告中的接口路径或字段定位兼容性变化。
 
-**[查看核心源码 · `redfish_acceptance.py`](portfolio/redfish_acceptance.py)**
+## 比对固件升级前后的 Redfish 响应
 
-## 快速运行
-
-在本仓库根目录运行。环境要求：Python 3.11 或更高版本。
+运行环境为 Python 3.11 或更高版本。
 
 ```sh
 python portfolio/redfish_acceptance.py
 ```
 
-## 验证范围
-
 回放 3 组模拟快照，版本由 v1 升到 v2 且能力完整时通过。移除重启入口后定位到 Manager.Reset，模拟网关超时则报告 504 和失败的管理接口路径。
 
-[输入格式、接口说明与更多用法](portfolio/README.md)
+## 实现与文档
 
-## 接口与来源
+- [查看核心源码 · redfish_acceptance.py](portfolio/redfish_acceptance.py)
+- [OpenBMC Test Automation 业务实现](redfish/managers/test_bmc_logservices.robot)
+- [接口、输入格式与示例](portfolio/README.md)
 
-本仓库包含 openbmc-test-automation 工程快照，本页介绍的实现位于 `portfolio/`。[原工程说明](README.upstream.md) · [来源与对应版本](portfolio/UPSTREAM.md)
+## 开源组件与许可
+
+OpenBMC Test Automation 提供BMC 管理接口自动化测试。 [OpenBMC Test Automation 固定版本](https://github.com/openbmc/openbmc-test-automation/tree/1acd70ae3232ed99a55b11779db5b12707370621) · [构建文档](README.upstream.md) · [许可说明](LICENSE)
