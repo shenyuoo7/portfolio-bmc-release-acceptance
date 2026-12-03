@@ -16,8 +16,4 @@ python portfolio/redfish_acceptance.py
 
 - [查看核心源码 · redfish_acceptance.py](portfolio/redfish_acceptance.py)
 - [OpenBMC Test Automation 业务实现](redfish/managers/test_bmc_logservices.robot)
-- [接口、输入格式与示例](portfolio/README.md)
-
-## 开源组件与许可
-
-OpenBMC Test Automation 提供BMC 管理接口自动化测试。 [OpenBMC Test Automation 固定版本](https://github.com/openbmc/openbmc-test-automation/tree/1acd70ae3232ed99a55b11779db5b12707370621) · [构建文档](README.upstream.md) · [许可说明](LICENSE)
+- [接口、输入格式与示例](portfolio/README.md) · [OpenBMC Test Automation 工程文档](README.upstream.md)
